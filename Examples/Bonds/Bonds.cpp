@@ -54,7 +54,7 @@ int main(int, char* []) {
 
         Calendar calendar = TARGET();
 
-        Date settlementDate(18, September, 2008);
+        Date settlementDate(18, September, 2016);
 
         Integer settlementDays = 3;
 
